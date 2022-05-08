@@ -9,7 +9,8 @@ Welcome to the malloclab-jungle wiki!
 
 
 ## Score board
-|사용구조|find 방식|점수|
-|------|--------|---|
-|묵시적 가용 리스트|first fit|**59**|
+|사용구조|find 방식|total score|util|thru|
+|------|--------|-----------|----|----|
+|묵시적 가용 리스트|first fit|**58**|44|14|
+|묵시적 가용 리스트|best fit|**58**|45|13|
 
