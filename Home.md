@@ -10,6 +10,6 @@ Welcome to the malloclab-jungle wiki!
 |method|total score|util|thru|
 |------|-----------|----|----|
 |[Implicit list + first fit](https://github.com/gon2gon2/malloclab-jungle/issues/3)|first fit|**58**|44|14|
-|[Implicit list + next fit](https://github.com/gon2gon2/malloclab-jungle/issues/2)|best fit|**58**|45|13|
+|[Implicit list + best fit](https://github.com/gon2gon2/malloclab-jungle/issues/2)|best fit|**58**|45|13|
 |[Explicit list(LIFO)](https://github.com/gon2gon2/malloclab-jungle/issues/2)|best fit|**82**|42|40|
 |[Explicit list(Address ordered)](https://github.com/gon2gon2/malloclab-jungle/issues/2)|best fit|**82**|42|40|
